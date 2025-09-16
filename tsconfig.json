@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "resolveJsonModule": true,
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Module System */
+    "module": "CommonJS",
+    "target": "ES2020",
+    "moduleResolution": "node",
+
+    /* Node.js support */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "strict": true,
+
+    /* Debugging */
+    "sourceMap": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
